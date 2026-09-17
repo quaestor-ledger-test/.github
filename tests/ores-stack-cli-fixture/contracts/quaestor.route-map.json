@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "service": "quaestor-ledger-test",
+  "map": {
+    "Healthz": {
+      "path": "/healthz",
+      "methods": ["GET"],
+      "authorization": {"mode": "public"},
+      "transports": ["http"]
+    },
+    "GetAccountBalance": {
+      "path": "/v1/tenants/{tenant_id}/accounts/{code}/balance",
+      "methods": ["GET"],
+      "authorization": {"mode": "service"},
+      "transports": ["http", "tcp"]
+    },
+    "VerifyPosting": {
+      "path": "/v1/verify/tenants/{tenant_id}/postings/{id}",
+      "methods": ["GET"],
+      "authorization": {"mode": "public"},
+      "transports": ["http"]
+    }
+  }
+}
