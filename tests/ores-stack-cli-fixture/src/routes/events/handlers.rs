@@ -9,6 +9,6 @@
 )]
 pub async fn watch_stream(
     ctx: TypedOperationContext<AppState, WatchLedgerEventsOperation>,
-) -> Result<LedgerEventOutput, LedgerEventError> {
+) -> ServerStreamResult<WatchLedgerEventsOperation> {
     todo!()
 }
